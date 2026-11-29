@@ -2,7 +2,7 @@
 """Rebuilds every page from assets/data/services.js. Run: python3 build.py
 Set SITE_URL to your GitHub Pages address (used for canonical links and sitemap)."""
 import re, json, html, os
-SITE_URL = "https://YOUR-USERNAME.github.io/citizen-services"   # <-- change this
+SITE_URL = "https://csc-vle-tools-desk.github.io/citizen-services"   # <-- change this
 BRAND = "Citizen Services"
 E = lambda s: html.escape(s, quote=True)
 src = open('assets/data/services.js', encoding='utf-8').read()

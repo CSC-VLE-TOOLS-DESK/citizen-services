@@ -8,7 +8,7 @@ No server and no database. Everything is saved in the visitor's own browser (loc
 1. Create a new repository named `citizen-services` on GitHub.
 2. Upload everything in this folder to the repository root.
 3. Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)` → Save.
-4. Open `https://YOUR-USERNAME.github.io/citizen-services/`.
+4. Open `https://csc-vle-tools-desk.github.io/citizen-services/`.
 5. Open `build.py`, set `SITE_URL` to that address, run `python3 build.py`, and upload the changed files (this fixes the canonical links and sitemap).
 
 ## Edit the content
