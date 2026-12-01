@@ -25,7 +25,7 @@ def page(file, root, key, title, desc, h1, sub, sid=None, hero=False):
         main = ('<main class="wrap">\n<div class="crumb"><a href="%sindex.html">Home</a> / %s</div>\n<h1 class="t">%s</h1><p class="sub">%s</p>\n'
                 '<noscript><p class="err">Please turn on JavaScript to use this page.</p></noscript>\n<div id="app"></div>\n</main>\n') % (root, E(h1), E(h1), E(sub))
     foot = ('<footer>Fees and documents change. Always confirm with the official portal. Data on this site is saved only in your browser.</footer>\n'
-            '<script src="%sassets/data/services.js?v=2"></script>\n<script src="%sassets/data/portals.js?v=3"></script>\n' + ('<script src="%sassets/data/forms.js?v=2"></script>\n' % root if key == 'service' else '') + '<script src="%sassets/js/app.js?v=3"></script>\n</body>\n</html>\n') % (root, root, root)
+            '<script src="%sassets/data/services.js?v=2"></script>\n<script src="%sassets/data/portals.js?v=4"></script>\n' + ('<script src="%sassets/data/forms.js?v=2"></script>\n' % root if key == 'service' else '') + '<script src="%sassets/js/app.js?v=4"></script>\n</body>\n</html>\n') % (root, root, root)
     open(file, 'w', encoding='utf-8').write(head + top + main + foot)
 
 page('index.html', '', 'home', BRAND + ' | 72 citizen services for CSC and VLE centres',
